@@ -1835,3 +1835,15 @@ button.s-card:hover {
 .feedback p {
   margin: 0 0 16px;
 }
+
+/* SaaSHub badge at the end of the footer links */
+.foot-badge {
+  display: inline-flex;
+  align-items: center;
+  margin-left: auto;
+}
+.foot-badge img {
+  display: block;
+  width: 150px;
+  height: auto;
+}
